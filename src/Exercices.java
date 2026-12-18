@@ -137,6 +137,21 @@ public class Exercices{
             System.out.println(resultat);
         }
         */
+
+        int a = 10;
+        int resultat = 10;
+        System.out.println(resultat -= a);
+        System.out.println(resultat);
+        System.out.println(resultat++);
+        System.out.println(++resultat);
+        resultat = 10;
+        System.out.println(resultat =      -a);
+        System.out.println(resultat);
+        System.out.println(--resultat);
+        System.out.println(resultat--);
+
+
+
     }
 
     private static void exercice1_1(){
@@ -426,11 +441,13 @@ public class Exercices{
 
     //exercice 12.1
     public static double diviser(int a, int b){
-        double resultat = -1;
+        int resultat = -1;
         try{
             resultat = a/b;
+            System.out.println("Dans le try:" + resultat);
         }
         catch(ArithmeticException e){
+            System.out.println("dans le catch: " + resultat);
             System.out.println("Erreur : "+ e.getMessage());
         }  
         return resultat;
